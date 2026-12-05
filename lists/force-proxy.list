@@ -1,6 +1,6 @@
 # NAME: force-proxy.list
 # SOURCE: https://github.com/v2fly/domain-list-community
-# TOTAL: 525
+# TOTAL: 527
 
 DOMAIN-SUFFIX,chat.com
 DOMAIN-SUFFIX,chatgpt.com
@@ -11,6 +11,8 @@ DOMAIN-SUFFIX,oaistatsig.com
 DOMAIN-SUFFIX,oaiusercontent.com
 DOMAIN-SUFFIX,openai.com
 DOMAIN-SUFFIX,openai.org
+DOMAIN-SUFFIX,openaimerge.com
+DOMAIN-SUFFIX,searchgpt.com
 DOMAIN-SUFFIX,sora.com
 DOMAIN-SUFFIX,openai.com.cdn.cloudflare.net
 DOMAIN,openaiapi-site.azureedge.net

@@ -1,6 +1,6 @@
 # NAME: apple.list
 # SOURCE: https://github.com/hydraponique/roscomvpn-geosite/blob/master/data/apple
-# TOTAL: 92
+# TOTAL: 98
 
 DOMAIN-SUFFIX,captive.apple.com
 DOMAIN-SUFFIX,appldnld.apple.com
@@ -94,3 +94,9 @@ DOMAIN-SUFFIX,ocsp.digicert.cn
 DOMAIN-SUFFIX,ocsp.digicert.com
 DOMAIN-SUFFIX,push.apple.com
 DOMAIN-SUFFIX,identity.apple.com
+DOMAIN-SUFFIX,apps.apple.com
+DOMAIN-SUFFIX,downloaddispatch.itunes.apple.com
+DOMAIN-SUFFIX,iosapps.itunes.apple.com
+DOMAIN-SUFFIX,mzstatic.com
+DOMAIN-SUFFIX,osxapps.itunes.apple.com
+DOMAIN-SUFFIX,phobos.apple.com
