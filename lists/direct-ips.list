@@ -1,6 +1,6 @@
 # NAME: direct-ips.list
 # SOURCE: https://github.com/hydraponique/roscomvpn-geoip/blob/master/release/text/direct.txt
-# TOTAL: 36740
+# TOTAL: 36745
 
 IP-CIDR,2.26.8.0/24,no-resolve
 IP-CIDR,2.26.10.0/24,no-resolve
@@ -2145,6 +2145,7 @@ IP-CIDR,31.77.47.0/24,no-resolve
 IP-CIDR,31.77.60.0/24,no-resolve
 IP-CIDR,31.77.71.0/24,no-resolve
 IP-CIDR,31.77.78.0/24,no-resolve
+IP-CIDR,31.77.120.0/24,no-resolve
 IP-CIDR,31.77.136.0/24,no-resolve
 IP-CIDR,31.77.143.0/24,no-resolve
 IP-CIDR,31.77.164.0/23,no-resolve
@@ -3490,6 +3491,7 @@ IP-CIDR,45.9.73.0/24,no-resolve
 IP-CIDR,45.9.75.0/24,no-resolve
 IP-CIDR,45.9.88.0/22,no-resolve
 IP-CIDR,45.9.118.0/24,no-resolve
+IP-CIDR,45.9.122.0/24,no-resolve
 IP-CIDR,45.9.140.0/22,no-resolve
 IP-CIDR,45.9.164.0/22,no-resolve
 IP-CIDR,45.9.192.0/22,no-resolve
@@ -4231,6 +4233,7 @@ IP-CIDR,45.89.228.96/27,no-resolve
 IP-CIDR,45.89.228.128/25,no-resolve
 IP-CIDR,45.89.229.0/24,no-resolve
 IP-CIDR,45.89.230.0/23,no-resolve
+IP-CIDR,45.89.247.0/24,no-resolve
 IP-CIDR,45.90.32.0/24,no-resolve
 IP-CIDR,45.90.33.0/25,no-resolve
 IP-CIDR,45.90.33.128/27,no-resolve
@@ -20141,6 +20144,7 @@ IP-CIDR,138.249.32.0/24,no-resolve
 IP-CIDR,138.249.34.0/24,no-resolve
 IP-CIDR,138.249.40.0/24,no-resolve
 IP-CIDR,138.249.42.0/24,no-resolve
+IP-CIDR,138.249.63.0/24,no-resolve
 IP-CIDR,138.249.102.0/23,no-resolve
 IP-CIDR,138.249.108.0/24,no-resolve
 IP-CIDR,138.249.120.0/24,no-resolve
@@ -21781,7 +21785,6 @@ IP-CIDR,176.53.148.0/22,no-resolve
 IP-CIDR,176.53.152.0/22,no-resolve
 IP-CIDR,176.53.157.0/24,no-resolve
 IP-CIDR,176.53.160.0/22,no-resolve
-IP-CIDR,176.53.168.0/24,no-resolve
 IP-CIDR,176.53.172.0/22,no-resolve
 IP-CIDR,176.53.180.0/22,no-resolve
 IP-CIDR,176.53.186.0/23,no-resolve
@@ -22625,6 +22628,7 @@ IP-CIDR,177.1.199.120/29,no-resolve
 IP-CIDR,177.28.4.0/24,no-resolve
 IP-CIDR,177.28.7.0/24,no-resolve
 IP-CIDR,177.29.204.0/22,no-resolve
+IP-CIDR,177.122.143.0/24,no-resolve
 IP-CIDR,177.177.185.0/24,no-resolve
 IP-CIDR,177.177.212.0/23,no-resolve
 IP-CIDR,177.177.219.0/24,no-resolve
@@ -34652,6 +34656,7 @@ IP-CIDR,200.96.106.0/23,no-resolve
 IP-CIDR,200.107.207.0/24,no-resolve
 IP-CIDR,200.141.176.0/24,no-resolve
 IP-CIDR,200.142.208.0/20,no-resolve
+IP-CIDR,200.149.183.0/24,no-resolve
 IP-CIDR,200.162.146.0/24,no-resolve
 IP-CIDR,200.163.80.0/21,no-resolve
 IP-CIDR,200.165.224.0/20,no-resolve
