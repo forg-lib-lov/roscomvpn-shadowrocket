@@ -1,6 +1,6 @@
 # NAME: direct-ips.list
 # SOURCE: https://github.com/hydraponique/roscomvpn-geoip/blob/master/release/text/direct.txt
-# TOTAL: 36609
+# TOTAL: 36617
 
 IP-CIDR,2.26.8.0/24,no-resolve
 IP-CIDR,2.26.10.0/24,no-resolve
@@ -6257,6 +6257,7 @@ IP-CIDR,46.173.0.0/20,no-resolve
 IP-CIDR,46.173.16.0/21,no-resolve
 IP-CIDR,46.173.24.0/22,no-resolve
 IP-CIDR,46.173.28.0/23,no-resolve
+IP-CIDR,46.173.31.0/24,no-resolve
 IP-CIDR,46.173.32.0/19,no-resolve
 IP-CIDR,46.173.176.0/20,no-resolve
 IP-CIDR,46.173.208.0/21,no-resolve
@@ -14543,7 +14544,7 @@ IP-CIDR,91.218.112.0/21,no-resolve
 IP-CIDR,91.218.128.0/21,no-resolve
 IP-CIDR,91.218.136.0/22,no-resolve
 IP-CIDR,91.218.144.0/22,no-resolve
-IP-CIDR,91.218.176.0/22,no-resolve
+IP-CIDR,91.218.179.0/24,no-resolve
 IP-CIDR,91.218.220.0/22,no-resolve
 IP-CIDR,91.218.228.0/22,no-resolve
 IP-CIDR,91.218.244.0/22,no-resolve
@@ -19703,7 +19704,7 @@ IP-CIDR,109.238.96.0/20,no-resolve
 IP-CIDR,109.238.204.0/24,no-resolve
 IP-CIDR,109.238.240.0/20,no-resolve
 IP-CIDR,109.239.128.0/22,no-resolve
-IP-CIDR,109.239.132.110/31,no-resolve
+IP-CIDR,109.239.132.111/32,no-resolve
 IP-CIDR,109.239.133.0/24,no-resolve
 IP-CIDR,109.239.134.0/24,no-resolve
 IP-CIDR,109.239.135.13/32,no-resolve
@@ -19844,6 +19845,7 @@ IP-CIDR,115.186.2.0/23,no-resolve
 IP-CIDR,115.186.6.0/23,no-resolve
 IP-CIDR,116.206.95.0/24,no-resolve
 IP-CIDR,119.76.70.76/32,no-resolve
+IP-CIDR,120.181.226.0/24,no-resolve
 IP-CIDR,121.127.37.0/25,no-resolve
 IP-CIDR,121.127.37.128/27,no-resolve
 IP-CIDR,121.127.37.160/28,no-resolve
@@ -20432,7 +20434,6 @@ IP-CIDR,144.217.227.0/24,no-resolve
 IP-CIDR,145.11.144.64/26,no-resolve
 IP-CIDR,145.11.144.192/26,no-resolve
 IP-CIDR,145.11.148.0/24,no-resolve
-IP-CIDR,145.11.151.0/24,no-resolve
 IP-CIDR,145.14.88.0/23,no-resolve
 IP-CIDR,145.14.94.0/24,no-resolve
 IP-CIDR,145.249.108.0/23,no-resolve
@@ -21613,6 +21614,11 @@ IP-CIDR,166.1.231.0/24,no-resolve
 IP-CIDR,166.49.253.34/32,no-resolve
 IP-CIDR,167.67.28.0/24,no-resolve
 IP-CIDR,167.67.121.0/24,no-resolve
+IP-CIDR,167.67.124.0/24,no-resolve
+IP-CIDR,167.67.150.0/24,no-resolve
+IP-CIDR,167.67.172.0/24,no-resolve
+IP-CIDR,167.67.185.0/24,no-resolve
+IP-CIDR,167.67.220.0/24,no-resolve
 IP-CIDR,167.104.64.0/22,no-resolve
 IP-CIDR,167.114.239.210/32,no-resolve
 IP-CIDR,167.150.18.0/24,no-resolve
@@ -24690,6 +24696,7 @@ IP-CIDR,185.18.112.0/21,no-resolve
 IP-CIDR,185.18.124.0/22,no-resolve
 IP-CIDR,185.18.200.0/22,no-resolve
 IP-CIDR,185.19.20.0/22,no-resolve
+IP-CIDR,185.19.101.250/32,no-resolve
 IP-CIDR,185.19.176.0/22,no-resolve
 IP-CIDR,185.19.202.0/24,no-resolve
 IP-CIDR,185.19.204.0/26,no-resolve
@@ -36603,6 +36610,7 @@ IP-CIDR6,2a13:5947:130::/47,no-resolve
 IP-CIDR6,2a13:5947:133::/48,no-resolve
 IP-CIDR6,2a13:5947:134::/46,no-resolve
 IP-CIDR6,2a13:5947:13b::/48,no-resolve
+IP-CIDR6,2a13:5947:13c::/48,no-resolve
 IP-CIDR6,2a13:5947:150::/48,no-resolve
 IP-CIDR6,2a14:25c0::/31,no-resolve
 IP-CIDR6,2a14:25c5::/32,no-resolve
